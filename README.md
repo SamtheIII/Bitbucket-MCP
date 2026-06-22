@@ -1,6 +1,6 @@
 # Bitbucket MCP Server
 
-An MCP server that connects Claude Desktop and Claude Code to Bitbucket Cloud, enabling AI-assisted bug triage, impact analysis, and test case authoring from live repository data.
+An MCP server that connects Claude Desktop and Claude Code to Bitbucket Cloud, enabling AI-assisted bug triage, impact analysis from live repository data.
 
 ## Tools
 
